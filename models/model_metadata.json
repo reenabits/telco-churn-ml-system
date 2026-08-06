@@ -1,0 +1,35 @@
+{
+  "model_version": "churn-rf-20260730-d0ad44f3",
+  "promoted_model_type": "candidate",
+  "trained_at": "2026-07-30T05:00:42.288298+00:00",
+  "validation_roc_auc": 0.8479174337260679,
+  "test_roc_auc": 0.8378329419965513,
+  "numeric_features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "SeniorCitizen",
+    "NumAddOnServices",
+    "AvgMonthlySpendToDate",
+    "ChargeMomentum",
+    "ContractRiskScore",
+    "IsAutoPay",
+    "ServiceValueRatio"
+  ],
+  "categorical_features": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "PaperlessBilling",
+    "TenureStage"
+  ]
+}

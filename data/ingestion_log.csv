@@ -1,0 +1,4 @@
+ingested_at,source_file,rows_read,rows_valid,rows_rejected,rows_new,rows_updated,master_table_size_after
+2026-07-30T03:52:56.438099+00:00,2026-07-28_customers.csv,3000,3000,0,3000,0,3000
+2026-07-30T03:52:56.438099+00:00,2026-07-29_customers.csv,3000,3000,0,3000,0,6000
+2026-07-30T03:52:56.438099+00:00,2026-07-30_customers.csv,1093,1093,0,1043,50,7043

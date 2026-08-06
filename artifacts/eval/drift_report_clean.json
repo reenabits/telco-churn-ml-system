@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-07-31T03:46:43.312404+00:00",
+  "baseline_file": "data/training_data.csv",
+  "recent_file": "recent_batch_clean.csv",
+  "n_baseline_rows": 7043,
+  "n_recent_rows": 500,
+  "n_warnings": 0,
+  "warnings": [],
+  "status": "PASS"
+}

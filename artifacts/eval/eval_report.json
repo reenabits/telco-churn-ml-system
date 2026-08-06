@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-07-30T05:00:42.288298+00:00",
+  "split_sizes": {
+    "train": 4930,
+    "val": 1056,
+    "test": 1057
+  },
+  "baseline": {
+    "val": {
+      "n_rows": 1056,
+      "roc_auc": 0.8497123527245949,
+      "pr_auc": 0.6504323218018845,
+      "accuracy": 0.7443181818181818,
+      "precision": 0.5109649122807017,
+      "recall": 0.8321428571428572,
+      "f1": 0.6331521739130435,
+      "log_loss": 0.4979840221079812,
+      "confusion_matrix": [
+        [
+          553,
+          223
+        ],
+        [
+          47,
+          233
+        ]
+      ]
+    },
+    "test": {
+      "n_rows": 1057,
+      "roc_auc": 0.8433292365263969,
+      "pr_auc": 0.6675612427648826,
+      "accuracy": 0.7464522232734153,
+      "precision": 0.5154394299287411,
+      "recall": 0.7722419928825622,
+      "f1": 0.6182336182336182,
+      "log_loss": 0.4812160828948271,
+      "confusion_matrix": [
+        [
+          572,
+          204
+        ],
+        [
+          64,
+          217
+        ]
+      ]
+    }
+  },
+  "candidate": {
+    "val": {
+      "n_rows": 1056,
+      "roc_auc": 0.8479174337260679,
+      "pr_auc": 0.6426001701885327,
+      "accuracy": 0.7556818181818182,
+      "precision": 0.5252293577981652,
+      "recall": 0.8178571428571428,
+      "f1": 0.6396648044692738,
+      "log_loss": 0.4872021189407241,
+      "confusion_matrix": [
+        [
+          569,
+          207
+        ],
+        [
+          51,
+          229
+        ]
+      ]
+    },
+    "test": {
+      "n_rows": 1057,
+      "roc_auc": 0.8378329419965513,
+      "pr_auc": 0.6726892399922565,
+      "accuracy": 0.7663197729422895,
+      "precision": 0.5435897435897435,
+      "recall": 0.7544483985765125,
+      "f1": 0.6318926974664679,
+      "log_loss": 0.4766866259738217,
+      "confusion_matrix": [
+        [
+          598,
+          178
+        ],
+        [
+          69,
+          212
+        ]
+      ]
+    }
+  },
+  "promotion_decision": {
+    "promote_candidate": true,
+    "candidate_val_auc": 0.8479174337260679,
+    "baseline_val_auc": 0.8497123527245949,
+    "auc_delta": -0.0017949189985270175,
+    "rule": "promote if candidate_auc >= 0.8 AND delta >= -0.01",
+    "reasons": [
+      "Candidate val AUC 0.8479 >= minimum bar 0.8",
+      "Candidate vs baseline delta -0.0018 within allowed regression of 0.01"
+    ]
+  },
+  "promoted_model": "candidate"
+}

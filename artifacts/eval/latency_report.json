@@ -1,0 +1,60 @@
+{
+  "sequential": {
+    "n_requests": 200,
+    "avg_ms": 22.07,
+    "median_ms": 21.46,
+    "p95_ms": 24.41,
+    "p99_ms": 30.37,
+    "min_ms": 20.23,
+    "max_ms": 71.52,
+    "throughput_req_per_sec": 45.3
+  },
+  "concurrent": {
+    "n_requests": 200,
+    "concurrency": 10,
+    "total_wall_time_sec": 4.726,
+    "throughput_req_per_sec": 42.32
+  },
+  "concurrency_sweep": [
+    {
+      "concurrency": 1,
+      "n_requests": 60,
+      "total_wall_time_sec": 1.356,
+      "throughput_req_per_sec": 44.25,
+      "avg_latency_ms": 22.42,
+      "p95_latency_ms": 24.23
+    },
+    {
+      "concurrency": 5,
+      "n_requests": 60,
+      "total_wall_time_sec": 1.446,
+      "throughput_req_per_sec": 41.51,
+      "avg_latency_ms": 119.14,
+      "p95_latency_ms": 146.21
+    },
+    {
+      "concurrency": 10,
+      "n_requests": 60,
+      "total_wall_time_sec": 1.467,
+      "throughput_req_per_sec": 40.89,
+      "avg_latency_ms": 236.94,
+      "p95_latency_ms": 332.17
+    },
+    {
+      "concurrency": 25,
+      "n_requests": 60,
+      "total_wall_time_sec": 1.457,
+      "throughput_req_per_sec": 41.18,
+      "avg_latency_ms": 567.35,
+      "p95_latency_ms": 804.52
+    },
+    {
+      "concurrency": 50,
+      "n_requests": 60,
+      "total_wall_time_sec": 1.518,
+      "throughput_req_per_sec": 39.53,
+      "avg_latency_ms": 1052.7,
+      "p95_latency_ms": 1243.15
+    }
+  ]
+}

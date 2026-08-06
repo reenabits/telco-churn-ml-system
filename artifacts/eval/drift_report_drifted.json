@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-07-31T03:46:43.931755+00:00",
+  "baseline_file": "data/training_data.csv",
+  "recent_file": "recent_batch_drifted.csv",
+  "n_baseline_rows": 7043,
+  "n_recent_rows": 500,
+  "n_warnings": 4,
+  "warnings": [
+    "[OUT OF RANGE] 'MonthlyCharges': 31.2% of values fall outside the training range [18.25, 118.75]",
+    "[DRIFT] 'MonthlyCharges': mean shifted to 90.58 from training mean 64.76 (0.86 standard deviations, threshold 0.5)",
+    "[NULL RATE] 'TotalCharges': 15.0% null in recent batch vs 0.0% at training time",
+    "[NEW CATEGORY] 'InternetService': unseen value(s) ['Satellite'] not present during training"
+  ],
+  "status": "FAIL"
+}
